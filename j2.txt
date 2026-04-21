@@ -1,1 +1,9 @@
+<<<<<<< HEAD
 fghfdghgjkxbcnvhmj,k
+=======
+<<<<<<< HEAD
+xxxxszfzgzhzfd:
+=======
+xcvbnmdfghjk
+>>>>>>> second
+>>>>>>> first
